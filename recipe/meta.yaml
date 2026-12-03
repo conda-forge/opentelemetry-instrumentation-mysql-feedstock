@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-mysql" %}
-{% set version = "0.66b2" %}
+{% set version = "0.66b3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_mysql-{{ version }}.tar.gz
-  sha256: 01757fdc664e176aabfe693071b2bb8cd167d15f05fc7b79e4a39ee38f29c3e6
+  sha256: dfada34561a64c0ebb3627024038e00338e2e23c8a507ea2cde0beb0466e891b
 
 build:
   noarch: python
@@ -22,8 +22,8 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation-dbapi ==0.66b2
-    - opentelemetry-instrumentation ==0.66b2
+    - opentelemetry-instrumentation-dbapi ==0.66b3
+    - opentelemetry-instrumentation ==0.66b3
     # - opentelemetry-test-utils ==0.37b0
     # - opentelemetry-instrumentation-mysql 
     # - mysql-connector-python ~=8.0
@@ -78,6 +78,7 @@ requirements:
     # - mysql-connector-python <10.0,>=8.0
     # - mysql-connector-python <10.0,>=8.0
     # - mysql-connector-python <10.0,>=8.0
+    # - mysql-connector-python >=8.0
     # - mysql-connector-python >=8.0
     # - mysql-connector-python >=8.0
     # - mysql-connector-python >=8.0
